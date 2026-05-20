@@ -1,0 +1,205 @@
+{
+  "id": "level-review-default",
+  "name": "等级评审材料准备清单",
+  "description": "医院等级评审材料准备标准台账，含台账准备→数据核实→报告初稿→多部门会签→提交五大阶段",
+  "version": "1.0.0",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "nodes": [
+    {
+      "id": "node-001",
+      "name": "台账准备",
+      "description": "收集、整理科室必备台账资料，包括科室设置、人员资质、设备清单",
+      "owner": "科室主任",
+      "deadline": "2026-02-15T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "node-001-1",
+          "name": "科室设置台账",
+          "description": "科室名称、编号、职能说明、床位数",
+          "owner": "科室主任",
+          "deadline": "2026-02-10T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-001-2",
+          "name": "人员资质台账",
+          "description": "医护人员执业证书、职称证明、培训记录",
+          "owner": "人事科",
+          "deadline": "2026-02-12T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-001-3",
+          "name": "设备清单",
+          "description": "科室设备台账，含设备名称、型号、购置时间、使用状态",
+          "owner": "设备科",
+          "deadline": "2026-02-14T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "node-002",
+      "name": "数据核实",
+      "description": "核查病案首页质量指标、质量指标数据、统计数据",
+      "owner": "病案室",
+      "deadline": "2026-03-15T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "node-002-1",
+          "name": "病案首页核查",
+          "description": "核查近6个月病案首页填写完整性、诊断准确性",
+          "owner": "病案室",
+          "deadline": "2026-03-05T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-002-2",
+          "name": "质量指标核查",
+          "description": "核查抗菌药物使用率、院内感染率、手术并发症等质量指标",
+          "owner": "质控办",
+          "deadline": "2026-03-10T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-002-3",
+          "name": "统计数据分析",
+          "description": "核实门诊/住院工作量、平均住院日、药品比例等统计数据",
+          "owner": "信息科",
+          "deadline": "2026-03-14T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "node-003",
+      "name": "报告初稿",
+      "description": "撰写自评报告，准备附件材料",
+      "owner": "评审办",
+      "deadline": "2026-04-20T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "node-003-1",
+          "name": "自评报告撰写",
+          "description": "按评审标准逐条自评，撰写自评报告正文",
+          "owner": "评审办",
+          "deadline": "2026-04-10T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-003-2",
+          "name": "附件材料准备",
+          "description": "整理各类制度文件、操作规程、应急预案等附件",
+          "owner": "医务处",
+          "deadline": "2026-04-18T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "node-004",
+      "name": "多部门会签",
+      "description": "医务处、信息科、后勤等部门会签确认",
+      "owner": "院办",
+      "deadline": "2026-05-10T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "node-004-1",
+          "name": "医务处会签",
+          "description": "医务处对医疗质量相关章节签字确认",
+          "owner": "医务处",
+          "deadline": "2026-04-28T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-004-2",
+          "name": "信息科会签",
+          "description": "信息科对信息化相关内容签字确认",
+          "owner": "信息科",
+          "deadline": "2026-04-30T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-004-3",
+          "name": "后勤会签",
+          "description": "后勤对基础设施、设备运维相关内容签字确认",
+          "owner": "后勤处",
+          "deadline": "2026-05-05T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-004-4",
+          "name": "财务会签",
+          "description": "财务对成本核算相关章节签字确认",
+          "owner": "财务科",
+          "deadline": "2026-05-08T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "node-005",
+      "name": "提交",
+      "description": "材料装订、封装，提交至评审办",
+      "owner": "评审办",
+      "deadline": "2026-05-20T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "node-005-1",
+          "name": "材料装订",
+          "description": "按要求装订成册，含目录、页码、隔页纸",
+          "owner": "评审办",
+          "deadline": "2026-05-18T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "node-005-2",
+          "name": "提交确认",
+          "description": "提交至评审办并获取收文回执",
+          "owner": "评审办",
+          "deadline": "2026-05-20T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

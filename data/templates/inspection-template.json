@@ -1,0 +1,214 @@
+{
+  "id": "inspection-default",
+  "name": "飞行检查自查清单",
+  "description": "医院飞行检查自查标准台账，参照飞行检查标准，涵盖证照资料、制度文件、现场准备、访谈准备四大模块",
+  "version": "1.0.0",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "nodes": [
+    {
+      "id": "insp-001",
+      "name": "证照资料",
+      "description": "准备医疗机构执业许可证、科室诊疗科目、人员资质证件、设备许可证等",
+      "owner": "院办",
+      "deadline": "2026-06-01T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "insp-001-1",
+          "name": "执业许可证",
+          "description": "医疗机构执业许可证（正本、副本）在有效期内，悬挂在规定位置",
+          "owner": "院办",
+          "deadline": "2026-05-25T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-001-2",
+          "name": "科室诊疗科目",
+          "description": "各科室诊疗科目与实际开展业务一致，在许可范围内",
+          "owner": "医务处",
+          "deadline": "2026-05-27T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-001-3",
+          "name": "人员资质",
+          "description": "医护人员执业证书、职称证明、处方权授予文件齐全",
+          "owner": "人事科",
+          "deadline": "2026-05-29T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-001-4",
+          "name": "大型设备许可证",
+          "description": "CT、MRI等大型设备配置许可证、使用许可证齐全",
+          "owner": "设备科",
+          "deadline": "2026-05-30T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "insp-002",
+      "name": "制度文件",
+      "description": "整理医疗质量安全管理、院内感染、培训演练等制度文件",
+      "owner": "医务处",
+      "deadline": "2026-06-05T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "insp-002-1",
+          "name": "医疗质量管理制度",
+          "description": "十八项核心制度文件完善（首诊负责、三级查房、危急值报告等）",
+          "owner": "医务处",
+          "deadline": "2026-06-02T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-002-2",
+          "name": "院内感染管理制度",
+          "description": "院感管理组织架构、消毒隔离制度、医疗废物管理规范",
+          "owner": "院感科",
+          "deadline": "2026-06-03T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-002-3",
+          "name": "培训演练记录",
+          "description": "近一年开展的应急演练、心肺复苏培训、院感培训记录",
+          "owner": "护理部",
+          "deadline": "2026-06-04T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-002-4",
+          "name": "药事管理制度",
+          "description": "处方管理、药品存储、麻醉药品管理、高警示药品管理",
+          "owner": "药剂科",
+          "deadline": "2026-06-05T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "insp-003",
+      "name": "现场准备",
+      "description": "检查科室环境、设施设备、药品储存、消毒物品管理",
+      "owner": "后勤处",
+      "deadline": "2026-06-10T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "insp-003-1",
+          "name": "科室环境",
+          "description": "科室清洁区、污染区划分明确，物品摆放有序，标识清晰",
+          "owner": "后勤处",
+          "deadline": "2026-06-07T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-003-2",
+          "name": "急救设备",
+          "description": "急救车、抢救设备完好，药品在有效期内",
+          "owner": "护理部",
+          "deadline": "2026-06-08T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-003-3",
+          "name": "药品储存",
+          "description": "药房、冰箱温湿度符合要求，药品分类存放，失效药品隔离",
+          "owner": "药剂科",
+          "deadline": "2026-06-09T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-003-4",
+          "name": "消毒物品管理",
+          "description": "消毒物品标注开启日期、失效日期，无过期物品",
+          "owner": "院感科",
+          "deadline": "2026-06-10T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "insp-004",
+      "name": "访谈准备",
+      "description": "准备管理人员、临床科室、医技科室访谈内容",
+      "owner": "人事科",
+      "deadline": "2026-06-15T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "insp-004-1",
+          "name": "管理人员访谈",
+          "description": "院领导、医务处、护理部主任对医院质量管理体系熟悉",
+          "owner": "院办",
+          "deadline": "2026-06-12T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-004-2",
+          "name": "临床科室访谈",
+          "description": "临床科室主任、护士长对十八项核心制度掌握情况",
+          "owner": "医务处",
+          "deadline": "2026-06-13T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-004-3",
+          "name": "医技科室访谈",
+          "description": "检验、影像科主任对质量控制、危急值报告流程熟悉",
+          "owner": "医务处",
+          "deadline": "2026-06-14T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "insp-004-4",
+          "name": "随机抽查考核",
+          "description": "准备心肺复苏、手卫生、院感防控等随机抽查考核内容",
+          "owner": "护理部",
+          "deadline": "2026-06-15T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "annual-audit-default",
+  "name": "年度检自查清单",
+  "description": "医院年度检自查标准台账，涵盖年报编制、财务审核、资产盘点三大模块",
+  "version": "1.0.0",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "nodes": [
+    {
+      "id": "annual-001",
+      "name": "年报编制",
+      "description": "编制医院年度工作报告，包括业务数据统计、工作总结、下年度计划",
+      "owner": "院办",
+      "deadline": "2026-12-15T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "annual-001-1",
+          "name": "业务数据统计",
+          "description": "统计门诊/住院工作量、手术量、科室绩效指标",
+          "owner": "信息科",
+          "deadline": "2026-12-01T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-001-2",
+          "name": "工作总结撰写",
+          "description": "撰写医院年度工作总结，含医疗质量、学科建设、人才培养",
+          "owner": "院办",
+          "deadline": "2026-12-10T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-001-3",
+          "name": "下年度计划编制",
+          "description": "编制下年度工作计划，含发展目标、预算计划、重点项目",
+          "owner": "院办",
+          "deadline": "2026-12-14T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "annual-002",
+      "name": "财务审核",
+      "description": "年度财务收支审核、成本核算分析、审计配合",
+      "owner": "财务科",
+      "deadline": "2027-01-20T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "annual-002-1",
+          "name": "收支审核",
+          "description": "审核年度收入支出、医保结算、药品耗材成本",
+          "owner": "财务科",
+          "deadline": "2027-01-10T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-002-2",
+          "name": "成本核算分析",
+          "description": "分析各科室成本效益、万元收入能耗比、耗材占比",
+          "owner": "财务科",
+          "deadline": "2027-01-15T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-002-3",
+          "name": "内部审计配合",
+          "description": "配合内审部门完成年度审计、发现问题整改",
+          "owner": "审计科",
+          "deadline": "2027-01-18T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-002-4",
+          "name": "税务申报",
+          "description": "完成年度税务申报、职工个税汇算清缴",
+          "owner": "财务科",
+          "deadline": "2027-01-20T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "annual-003",
+      "name": "资产盘点",
+      "description": "医院固定资产、药品耗材、库存物资年度盘点",
+      "owner": "后勤处",
+      "deadline": "2026-12-31T17:00:00Z",
+      "status": "pending",
+      "attachments": [],
+      "children": [
+        {
+          "id": "annual-003-1",
+          "name": "固定资产盘点",
+          "description": "盘点医疗设备、家具、房屋建筑，核对资产卡片",
+          "owner": "设备科",
+          "deadline": "2026-12-25T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-003-2",
+          "name": "药品耗材盘点",
+          "description": "盘点药房、耗材库房，核对账物一致性",
+          "owner": "药剂科",
+          "deadline": "2026-12-28T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-003-3",
+          "name": "低值易耗品盘点",
+          "description": "盘点办公用品、劳保物资、后勤物资",
+          "owner": "后勤处",
+          "deadline": "2026-12-30T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        },
+        {
+          "id": "annual-003-4",
+          "name": "盘点报告编制",
+          "description": "编制年度资产盘点报告，含盘盈盘亏说明、报废申请",
+          "owner": "财务科",
+          "deadline": "2026-12-31T17:00:00Z",
+          "status": "pending",
+          "attachments": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

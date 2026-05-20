@@ -1,0 +1,51 @@
+{
+  "name": "review-checklist-tracker",
+  "version": "1.0.0",
+  "description": "等级评审材料进度追踪器 — 将等级评审/飞检材料准备按时间轴分解为任务节点，自动追踪完成度，超时自动升级，输出清单化进度报告",
+  "main": "build/index.js",
+  "bin": {
+    "rct": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "figlet": "^1.7.0",
+    "inquirer": "^8.2.6",
+    "js-yaml": "^4.1.0",
+    "luxon": "^3.4.4",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/jest": "^30.0.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.10",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "hospital",
+    "review",
+    "checklist",
+    "tracker",
+    "医疗评审",
+    "等级评审",
+    "飞检"
+  ],
+  "license": "MIT"
+}
